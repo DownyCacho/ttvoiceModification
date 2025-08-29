@@ -1,0 +1,7 @@
+body {
+    background-image: url('/Assets/media/images/fondo-sesion.png'); /* Ruta a la imagen de fondo */
+    background-size: cover;        /* La imagen cubre toda la pantalla */
+    background-repeat: no-repeat;  /* No se repite */
+    background-position: center;   /* Centrada */
+    min-height: 100vh;             /* Asegura que cubra toda la altura */
+}

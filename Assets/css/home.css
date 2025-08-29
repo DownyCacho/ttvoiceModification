@@ -1,0 +1,109 @@
+html, body {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+header, .features, .stats, .cta-banner, footer, .hero {
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 1024px) {
+    .features, .stats {
+        padding: 40px 10px;
+        gap: 20px;
+    }
+    .cta-banner {
+        padding: 40px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 10px;
+        height: auto;
+    }
+    .logo {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+    .nav-buttons {
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+    }
+    .nav-buttons button {
+        padding: 8px 12px;
+        margin-left: 8px;
+        font-size: 0.95rem;
+    }
+    .hero {
+        padding: 100px 10px 30px;
+    }
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    .features, .stats {
+        grid-template-columns: 1fr;
+        padding: 30px 5px;
+    }
+    .feature, .stat {
+        padding: 18px 10px;
+    }
+    .cta-banner {
+        padding: 30px 5px;
+        margin: 40px 0 0;
+    }
+    .cta-banner h2 {
+        font-size: 1.2rem;
+    }
+    .cta-banner button {
+        padding: 10px 18px;
+        font-size: 0.95rem;
+    }
+    footer {
+        padding: 18px 5px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px 5px;
+    }
+    .logo {
+        font-size: 1rem;
+    }
+    .nav-buttons button {
+        padding: 6px 8px;
+        font-size: 0.85rem;
+    }
+    .hero {
+        padding: 90px 5px 20px;
+    }
+    .hero h1 {
+        font-size: 1.1rem;
+    }
+    .cta-banner h2 {
+        font-size: 1rem;
+    }
+}
+
+/* ...código existente... */
